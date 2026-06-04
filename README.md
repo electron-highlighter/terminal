@@ -27,3 +27,10 @@ Below you will find steps to install this theme in Terminal.app and iTerm2.
 - Click on Load Presets > Import
 - Select the `electron.itermcolors` file
 - Click on Load Presets and choose the electron color scheme
+
+## Electron Highlighter Day (light)
+
+A light variant is available alongside the dark theme. Use the `electron-day.itermcolors`,
+`gnome-terminal-day.sh`, and `linux-console-day.sh` files in this folder the same way you use
+the dark ones. The Day files are generated from the `palette/` repo — edit the palette there
+and run `npm run build` to regenerate.
