@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Base16 - Gnome Terminal color scheme install script
+# Electron Highlighter - Gnome Terminal color scheme install script
 
 [[ -z "$PROFILE_NAME" ]] && PROFILE_NAME="electron-highlighter"
 [[ -z "$PROFILE_SLUG" ]] && PROFILE_SLUG="electron-highlighter"
@@ -58,10 +58,10 @@ if which "$DCONF" > /dev/null 2>&1; then
 
         # update profile values with theme options
         dset visible-name "'$PROFILE_NAME'"
-        dset palette "['#65737e', '#e2495c', '#6ff875', '#dfd282', '#5f9dff', '#ca80f5', '#60f2f7', '#dfe1e8', '#c0c5ce', '#e2495c', '#6ff875', '#dfd282', '#5f9dfe', '#ca80f5', '#60f2f7', '#dfe1e8']"
-        dset background-color "'#191d29'"
-        dset foreground-color "'#96a6c8'"
-        dset bold-color "'#96a6c8'"
+        dset palette "['#15161e', '#f7768e', '#58ffc7', '#ffd9af', '#82aaff', '#d2a6ef', '#57f9ff', '#7c8eac', '#506686', '#ff93a7', '#58ffc7', '#ffd9af', '#82aaff', '#d2a6ef', '#57f9ff', '#c5cee0']"
+        dset background-color "'#24283b'"
+        dset foreground-color "'#a8b5d1'"
+        dset bold-color "'#a8b5d1'"
         dset bold-color-same-as-fg "true"
         dset use-theme-colors "false"
         dset use-theme-background "false"
@@ -104,14 +104,14 @@ glist_append() {
     "$GCONFTOOL" --set --type list --list-type $type "$key" "[$entries]"
 }
 
-# Append the Base16 profile to the profile list
+# Append the profile to the profile list
 glist_append string /apps/gnome-terminal/global/profile_list "$PROFILE_SLUG"
 
 gset string visible_name "$PROFILE_NAME"
-gset string palette "#65737e:#e2495c:#6ff875:#dfd282:#5f9dff:#ca80f5:#60f2f7:#dfe1e8:#c0c5ce:#e2495c:#6ff875:#dfd282:#5f9dfe:#ca80f5:#60f2f7:#dfe1e8"
-gset string background_color "#191d29"
-gset string foreground_color "#96a6c8"
-gset string bold_color "#96a6c8"
+gset string palette "#15161e:#f7768e:#58ffc7:#ffd9af:#82aaff:#d2a6ef:#57f9ff:#7c8eac:#506686:#ff93a7:#58ffc7:#ffd9af:#82aaff:#d2a6ef:#57f9ff:#c5cee0"
+gset string background_color "#24283b"
+gset string foreground_color "#a8b5d1"
+gset string bold_color "#a8b5d1"
 gset bool   bold_color_same_as_fg "true"
 gset bool   use_theme_colors "false"
 gset bool   use_theme_background "false"
